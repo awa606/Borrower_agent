@@ -2,10 +2,10 @@
 
 ## Current Version
 
-- `version`：`m1_chapter001_hall`
-- `status`：draft for first illustration test
-- `source_scene`：`scenes/borrower/chapter001_hall/scene_card.md`
-- `prompt`：`prompts/borrower/chapter001_hall/prompt.md`
+- `version`：`m1_1_identity_exposure`
+- `status`：draft for character narrative illustration test
+- `source_scene`：`scenes/borrower/chapter001_identity_exposure/scene_card.md`
+- `prompt`：`prompts/borrower/chapter001_identity_exposure/prompt.md`
 
 ## Locked In M1
 
@@ -14,6 +14,8 @@
 - 现实公共服务大厅环境。
 - 透明文件袋、手机、审核材料。
 - 不使用 LoRA、IPAdapter、ControlNet。
+- 中景构图中必须让许知遥成为第一视觉焦点。
+- 情绪状态使用克制震惊，不使用失控尖叫。
 
 ## Not Locked
 
@@ -24,4 +26,4 @@
 
 ## Next Decision
 
-首图评审后再决定是否把发型、服装和面部特征提升为 `locked`。
+M1.1 评审后再决定是否把前景表演、透明文件袋/手机、电子屏身份冒用构图提升为 `locked`。

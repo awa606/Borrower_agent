@@ -42,6 +42,18 @@ clean manga linework, readable silhouettes, controlled facial detail, soft clear
 low quality, blurry, bad anatomy, extra fingers, broken hands, deformed face, different character, wrong identity, watermark, screenshot UI, garbled text, oversexualized, school uniform, fantasy armor, idol costume, copied manga panel
 ```
 
+## m1_1_identity_exposure_block
+
+```text
+Xu Zhiyao in the foreground, medium shot, restrained shock, pupils slightly widened, lips pressed tight, tense shoulders, holding a transparent document folder with a blue sticky note and a phone, noticing a large public digital screen behind her showing a blurred female video identity interface, public identity exposure, character-first narrative illustration
+```
+
+## m1_1_negative_block
+
+```text
+tiny distant character, faceless silhouette protagonist, empty office hall as main subject, people working normally, readable UI text, screaming, crying loudly, idol pose, glamour portrait, fantasy setting, copied panel layout
+```
+
 ## comfyui_params
 
 ```json

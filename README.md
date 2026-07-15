@@ -4,7 +4,7 @@
 
 ## 当前定位
 
-本仓库的 v0.1 目标是先搭建可复用模板。M1 目标是跑通第一条“小说到插画”生产链路：从第一章文本提取视觉需求，组合角色、场景和镜头 Prompt Blocks，再用 ComfyUI 生成一张本地首图并记录评审。
+本仓库的 v0.1 目标是先搭建可复用模板。M1 目标是跑通第一条“小说到插画”生产链路。M1.1 继续强化首图问题：从“环境成立”推进到“人物叙事成立”，让许知遥、关键道具和身份冒用冲突成为画面第一优先级。
 
 当前主流程：
 
@@ -44,5 +44,7 @@
 - 角色：`characters/borrower/xuzhiyao/`
 - 场景：`scenes/borrower/chapter001_hall/`
 - 提示词样例：`prompts/borrower/chapter001_hall/prompt.md`
+- M1.1 角色剧情图：`scenes/borrower/chapter001_identity_exposure/`
+- M1.1 提示词与评审：`prompts/borrower/chapter001_identity_exposure/`
 
 M1 只生成一张本地首图用于验证链路。图片文件继续被 `.gitignore` 排除，不上传 GitHub。

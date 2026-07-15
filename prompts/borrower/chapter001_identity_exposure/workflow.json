@@ -1,0 +1,100 @@
+﻿{
+    "4":  {
+              "class_type":  "CheckpointLoaderSimple",
+              "inputs":  {
+                             "ckpt_name":  "animagine-xl-4.0-opt.safetensors"
+                         }
+          },
+    "5":  {
+              "class_type":  "EmptyLatentImage",
+              "inputs":  {
+                             "width":  1024,
+                             "height":  1024,
+                             "batch_size":  1
+                         }
+          },
+    "6":  {
+              "class_type":  "CLIPTextEncodeSDXL",
+              "inputs":  {
+                             "clip":  [
+                                          "4",
+                                          1
+                                      ],
+                             "width":  1024,
+                             "height":  1024,
+                             "crop_w":  0,
+                             "crop_h":  0,
+                             "target_width":  1024,
+                             "target_height":  1024,
+                             "text_g":  "Xu Zhiyao, 27-year-old modern Chinese woman, realistic suspense protagonist, clear same character identity, restrained and analytical, her name and image are being misused in a public video, restrained shock, pupils slightly widened, lips pressed tight, tense shoulders, controlled expression, silent panic held back, not screaming, not crying, transparent document folder held tightly in the foreground, small blue sticky note on the folder, phone in her other hand with screen glow, official review papers visible, no readable text, large public digital screen behind her showing a blurred female face in a video frame, abstract identity warning shapes, public identity exposure, several background figures turning their heads toward her, modern public service hall, guardianship review counter, institutional interior, cold white ceiling lights, public procedure interrupted, office desks and queue area only as background support, medium shot, 35mm cinematic framing, character-first composition, Xu Zhiyao occupies the foreground, document folder and phone clearly visible, large digital screen readable as background story element, shallow but not extreme depth of field, clean manga linework, controlled facial detail, readable silhouette, restrained blue-gray palette, cinematic modern suspense illustration, high quality single illustration, not photo-realistic",
+                             "text_l":  "Xu Zhiyao, 27-year-old modern Chinese woman, realistic suspense protagonist, clear same character identity, restrained and analytical, her name and image are being misused in a public video, restrained shock, pupils slightly widened, lips pressed tight, tense shoulders, controlled expression, silent panic held back, not screaming, not crying, transparent document folder held tightly in the foreground, small blue sticky note on the folder, phone in her other hand with screen glow, official review papers visible, no readable text, large public digital screen behind her showing a blurred female face in a video frame, abstract identity warning shapes, public identity exposure, several background figures turning their heads toward her, modern public service hall, guardianship review counter, institutional interior, cold white ceiling lights, public procedure interrupted, office desks and queue area only as background support, medium shot, 35mm cinematic framing, character-first composition, Xu Zhiyao occupies the foreground, document folder and phone clearly visible, large digital screen readable as background story element, shallow but not extreme depth of field, clean manga linework, controlled facial detail, readable silhouette, restrained blue-gray palette, cinematic modern suspense illustration, high quality single illustration, not photo-realistic"
+                         }
+          },
+    "7":  {
+              "class_type":  "CLIPTextEncodeSDXL",
+              "inputs":  {
+                             "clip":  [
+                                          "4",
+                                          1
+                                      ],
+                             "width":  1024,
+                             "height":  1024,
+                             "crop_w":  0,
+                             "crop_h":  0,
+                             "target_width":  1024,
+                             "target_height":  1024,
+                             "text_g":  "low quality, blurry, bad anatomy, extra fingers, broken hands, deformed face, different character, wrong identity, tiny distant character, faceless silhouette protagonist, empty office hall as main subject, people working normally, readable UI text, garbled text, watermark, QR code, teenage girl, idol costume, school uniform, fantasy armor, glamorous dress, oversexualized pose, screaming, crying loudly, villain smile, copied manga panel, multi-panel comic layout, old-series character traits",
+                             "text_l":  "low quality, blurry, bad anatomy, extra fingers, broken hands, deformed face, different character, wrong identity, tiny distant character, faceless silhouette protagonist, empty office hall as main subject, people working normally, readable UI text, garbled text, watermark, QR code, teenage girl, idol costume, school uniform, fantasy armor, glamorous dress, oversexualized pose, screaming, crying loudly, villain smile, copied manga panel, multi-panel comic layout, old-series character traits"
+                         }
+          },
+    "3":  {
+              "class_type":  "KSampler",
+              "inputs":  {
+                             "seed":  2026071511,
+                             "steps":  28,
+                             "cfg":  6.5,
+                             "sampler_name":  "dpmpp_2m_sde",
+                             "scheduler":  "karras",
+                             "denoise":  1.0,
+                             "model":  [
+                                           "4",
+                                           0
+                                       ],
+                             "positive":  [
+                                              "6",
+                                              0
+                                          ],
+                             "negative":  [
+                                              "7",
+                                              0
+                                          ],
+                             "latent_image":  [
+                                                  "5",
+                                                  0
+                                              ]
+                         }
+          },
+    "8":  {
+              "class_type":  "VAEDecode",
+              "inputs":  {
+                             "samples":  [
+                                             "3",
+                                             0
+                                         ],
+                             "vae":  [
+                                         "4",
+                                         2
+                                     ]
+                         }
+          },
+    "9":  {
+              "class_type":  "SaveImage",
+              "inputs":  {
+                             "filename_prefix":  "borrower_m1_1/chapter001_identity_exposure_001",
+                             "images":  [
+                                            "8",
+                                            0
+                                        ]
+                         }
+          }
+}
