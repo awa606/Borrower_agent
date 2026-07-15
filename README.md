@@ -4,7 +4,7 @@
 
 ## 当前定位
 
-本仓库的 v0.1 目标是先搭建可复用模板，不直接开发大型 Agent，不进入批量出图、漫画分镜或 LoRA 训练。
+本仓库的 v0.1 目标是先搭建可复用模板。M1 目标是跑通第一条“小说到插画”生产链路：从第一章文本提取视觉需求，组合角色、场景和镜头 Prompt Blocks，再用 ComfyUI 生成一张本地首图并记录评审。
 
 当前主流程：
 
@@ -17,7 +17,7 @@
 - `novel/`：当前《借名者》小说文本、人物圣经、大纲、细纲、章节正文、伏笔与状态文档。
 - `characters/`：v0.1 新增的文本/视觉角色素材库，当前先建立《借名者》许知遥 MVP。
 - `scenes/`：小说场景转画面规格样例。
-- `prompts/`：按角色、场景和画面目标整理的 Prompt Blocks 样例。
+- `prompts/`：按角色、场景和画面目标整理的 Prompt Blocks、首图 prompt、实际工作流和评审记录。
 - `templates/`：可复制到其他项目的角色卡、场景卡、章节分析、提示词、风格参考和评审模板。
 - `illustration_comic/`：已有插画/漫画提示词流程，当前保留 v0 输出和 smoke test 记录。
 - `agent_tools/`：小说 agent 脚本、system prompts 和小说知识库文本。
@@ -30,18 +30,19 @@
 
 旧系列角色不会进入《借名者》角色素材库；只能作为流程经验被文档化。
 
-## v0.1 使用方式
+## 使用方式
 
 1. 先阅读 `docs/AI_CREATION_PIPELINE.md` 理解小说到插画提示词的流程。
-2. 用 `templates/character_card.md` 为角色建立文本/视觉设定。
-3. 用 `templates/scene_card.md` 把小说片段转成画面规格。
-4. 用 `templates/prompt_block.md` 编译为 ComfyUI Prompt Blocks。
-5. 用 `docs/QUALITY_CHECKLIST.md` 做角色一致性、风格污染和提示词可跑通检查。
+2. 用 `templates/chapter_visual_analysis.md` 把章节转成视觉需求。
+3. 用 `characters/borrower/xuzhiyao/` 匹配角色视觉锚点。
+4. 用 `scenes/borrower/chapter001_hall/` 建立场景卡、环境、光线和镜头。
+5. 用 `docs/PROMPT_COMPOSER.md` 组合 Prompt Blocks。
+6. 按 `docs/COMFYUI_PIPELINE.md` 运行单图 ComfyUI 测试，并在 `review.md` 记录结果。
 
 ## 当前 MVP
 
 - 角色：`characters/borrower/xuzhiyao/`
-- 场景：`scenes/borrower/opening_public_hall_v0.md`
-- 提示词样例：`prompts/borrower/xuzhiyao_opening_public_hall_v0.md`
+- 场景：`scenes/borrower/chapter001_hall/`
+- 提示词样例：`prompts/borrower/chapter001_hall/prompt.md`
 
-MVP 只提供文本资产和少量单图提示词，不默认运行 ComfyUI。
+M1 只生成一张本地首图用于验证链路。图片文件继续被 `.gitignore` 排除，不上传 GitHub。

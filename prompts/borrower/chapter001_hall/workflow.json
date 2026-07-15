@@ -1,0 +1,100 @@
+﻿{
+    "4":  {
+              "class_type":  "CheckpointLoaderSimple",
+              "inputs":  {
+                             "ckpt_name":  "animagine-xl-4.0-opt.safetensors"
+                         }
+          },
+    "5":  {
+              "class_type":  "EmptyLatentImage",
+              "inputs":  {
+                             "width":  1024,
+                             "height":  1024,
+                             "batch_size":  1
+                         }
+          },
+    "6":  {
+              "class_type":  "CLIPTextEncodeSDXL",
+              "inputs":  {
+                             "clip":  [
+                                          "4",
+                                          1
+                                      ],
+                             "width":  1024,
+                             "height":  1024,
+                             "crop_w":  0,
+                             "crop_h":  0,
+                             "target_width":  1024,
+                             "target_height":  1024,
+                             "text_g":  "Xu Zhiyao, 27-year-old modern Chinese woman, realistic suspense protagonist, restrained and analytical, her name and image are being misused in a public video, tense but controlled under public pressure, clear same character identity, plain office-casual shirt or light jacket, dark simple trousers, transparent document folder, phone, restrained gray white dark blue palette, practical contemporary clothing, standing near the guardianship review counter, one hand pressing a transparent document folder, shoulders tense, lips slightly tightened, focused eyes, trying to stay rational while people turn toward her, modern public service hall, guardianship review counter, queue number display, wall-mounted electronic screen playing an unclear public video, people holding forms and phones pausing and turning around, public procedure interrupted by sudden online scandal, wide shot, slightly elevated angle, clear environment storytelling, triangular composition between Xu Zhiyao, the review counter, and the wall screen, single readable focal point, clean manga linework, readable silhouettes, controlled facial detail, soft clear color blocks, restrained saturation, cold white ceiling lights, blue-white electronic screen glow, cinematic but grounded modern suspense mood, high quality single illustration, not photo-realistic",
+                             "text_l":  "Xu Zhiyao, 27-year-old modern Chinese woman, realistic suspense protagonist, restrained and analytical, her name and image are being misused in a public video, tense but controlled under public pressure, clear same character identity, plain office-casual shirt or light jacket, dark simple trousers, transparent document folder, phone, restrained gray white dark blue palette, practical contemporary clothing, standing near the guardianship review counter, one hand pressing a transparent document folder, shoulders tense, lips slightly tightened, focused eyes, trying to stay rational while people turn toward her, modern public service hall, guardianship review counter, queue number display, wall-mounted electronic screen playing an unclear public video, people holding forms and phones pausing and turning around, public procedure interrupted by sudden online scandal, wide shot, slightly elevated angle, clear environment storytelling, triangular composition between Xu Zhiyao, the review counter, and the wall screen, single readable focal point, clean manga linework, readable silhouettes, controlled facial detail, soft clear color blocks, restrained saturation, cold white ceiling lights, blue-white electronic screen glow, cinematic but grounded modern suspense mood, high quality single illustration, not photo-realistic"
+                         }
+          },
+    "7":  {
+              "class_type":  "CLIPTextEncodeSDXL",
+              "inputs":  {
+                             "clip":  [
+                                          "4",
+                                          1
+                                      ],
+                             "width":  1024,
+                             "height":  1024,
+                             "crop_w":  0,
+                             "crop_h":  0,
+                             "target_width":  1024,
+                             "target_height":  1024,
+                             "text_g":  "low quality, blurry, bad anatomy, extra fingers, broken hands, deformed face, different character, wrong identity, teenage girl, idol costume, school uniform, fantasy armor, glamorous dress, oversexualized pose, villain smile, readable UI text, watermark, QR code, garbled text, copied manga panel, multi-panel comic layout, old-series character traits",
+                             "text_l":  "low quality, blurry, bad anatomy, extra fingers, broken hands, deformed face, different character, wrong identity, teenage girl, idol costume, school uniform, fantasy armor, glamorous dress, oversexualized pose, villain smile, readable UI text, watermark, QR code, garbled text, copied manga panel, multi-panel comic layout, old-series character traits"
+                         }
+          },
+    "3":  {
+              "class_type":  "KSampler",
+              "inputs":  {
+                             "seed":  2026071501,
+                             "steps":  28,
+                             "cfg":  6.5,
+                             "sampler_name":  "dpmpp_2m_sde",
+                             "scheduler":  "karras",
+                             "denoise":  1.0,
+                             "model":  [
+                                           "4",
+                                           0
+                                       ],
+                             "positive":  [
+                                              "6",
+                                              0
+                                          ],
+                             "negative":  [
+                                              "7",
+                                              0
+                                          ],
+                             "latent_image":  [
+                                                  "5",
+                                                  0
+                                              ]
+                         }
+          },
+    "8":  {
+              "class_type":  "VAEDecode",
+              "inputs":  {
+                             "samples":  [
+                                             "3",
+                                             0
+                                         ],
+                             "vae":  [
+                                         "4",
+                                         2
+                                     ]
+                         }
+          },
+    "9":  {
+              "class_type":  "SaveImage",
+              "inputs":  {
+                             "filename_prefix":  "borrower_m1/chapter001_hall_001",
+                             "images":  [
+                                            "8",
+                                            0
+                                        ]
+                         }
+          }
+}
