@@ -1,0 +1,35 @@
+{
+  "schema_version": "visual_role_profile_v0",
+  "role_name": "周应白",
+  "source_file": "novel_workbench\\01_角色库\\P1-N-5_借名者_人物圣经.md",
+  "source_kind": "character_bible_entry",
+  "visual_role_profile": {
+    "identity_anchor": "adult fictional character named 周应白, same character identity, 周应白，视觉外貌锚点待补充，先使用克制、清晰的现代角色设计",
+    "narrative_identity_note": "主要对手、主题反面",
+    "appearance_anchor": [
+      "周应白，视觉外貌锚点待补充，先使用克制、清晰的现代角色设计"
+    ],
+    "hair_anchor": [
+      "发型未锁定，生成前需人工补充发型锚点"
+    ],
+    "wardrobe_anchor": [
+      "服装未锁定，按当前场景选择朴素、清晰、不过度抢戏的造型"
+    ],
+    "expression_anchor": [
+      "不亲自下场，只用代理人和模板说话",
+      "切断沟通，转移叙事焦点"
+    ],
+    "forbidden_drift": [
+      "不要改变角色身份",
+      "不要把角色画成陌生人",
+      "不要生成截图 UI、水印、乱码文字",
+      "不要加入未在场景规格中出现的成人/显性元素"
+    ]
+  },
+  "prompt_blocks": {
+    "identity_block": "adult fictional character named 周应白, same character identity, 周应白，视觉外貌锚点待补充，先使用克制、清晰的现代角色设计",
+    "wardrobe_block": "服装未锁定，按当前场景选择朴素、清晰、不过度抢戏的造型",
+    "expression_block": "不亲自下场，只用代理人和模板说话；切断沟通，转移叙事焦点",
+    "negative_identity_block": "不要改变角色身份, 不要把角色画成陌生人, 不要生成截图 UI、水印、乱码文字, 不要加入未在场景规格中出现的成人/显性元素"
+  }
+}

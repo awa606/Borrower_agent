@@ -1,0 +1,65 @@
+[
+  {
+    "chapter_title": "她在屏幕里道歉",
+    "source_summary": "许知遥排到监护审核窗口前，电子屏忽然切成一条热搜视频。 视频里的女人也叫许知遥。 她穿着一件灰色衬衫，坐在白墙前，低着眼说：“我是许知遥。我承认三年前的那份证明由我提供，我愿意承担所有后果。”",
+    "characters": [
+      "许知遥"
+    ],
+    "location": "公共服务大厅，审核窗口，墙面电子屏",
+    "lighting": "室内公共照明，冷白顶光，电子屏反光",
+    "must_not": [
+      "不要加入章节未出现的成人/显性内容",
+      "不要把角色身份画错",
+      "不要生成乱码文字或截图界面"
+    ],
+    "scene_id": "half_body_character",
+    "image_goal": "半身角色插画",
+    "visual_moment": "许知遥在压力下保持克制，手中保留关键材料或手机",
+    "pose_action": "upper body, tense shoulders, one hand holding documents or phone, controlled expression",
+    "emotion": "克制、紧张、强行保持理性",
+    "composition": "单人半身，人物占画面主体，背景信息简化但可辨",
+    "camera": "medium close-up, eye-level camera, slight foreground document detail"
+  },
+  {
+    "chapter_title": "她在屏幕里道歉",
+    "source_summary": "许知遥排到监护审核窗口前，电子屏忽然切成一条热搜视频。 视频里的女人也叫许知遥。 她穿着一件灰色衬衫，坐在白墙前，低着眼说：“我是许知遥。我承认三年前的那份证明由我提供，我愿意承担所有后果。”",
+    "characters": [
+      "许知遥"
+    ],
+    "location": "公共服务大厅，审核窗口，墙面电子屏",
+    "lighting": "室内公共照明，冷白顶光，电子屏反光",
+    "must_not": [
+      "不要加入章节未出现的成人/显性内容",
+      "不要把角色身份画错",
+      "不要生成乱码文字或截图界面"
+    ],
+    "scene_id": "scene_illustration",
+    "image_goal": "场景插画",
+    "visual_moment": "公共服务大厅，审核窗口，墙面电子屏中，公开视频或系统提示打断原本流程",
+    "pose_action": "main character standing near the service counter, surrounding people turning toward the screen",
+    "emotion": "公共压力、凝固的空气、被围观感",
+    "composition": "宽幅场景，角色、窗口、电子屏形成三角构图",
+    "camera": "wide shot, slightly elevated angle, clear environment storytelling"
+  },
+  {
+    "chapter_title": "她在屏幕里道歉",
+    "source_summary": "许知遥排到监护审核窗口前，电子屏忽然切成一条热搜视频。 视频里的女人也叫许知遥。 她穿着一件灰色衬衫，坐在白墙前，低着眼说：“我是许知遥。我承认三年前的那份证明由我提供，我愿意承担所有后果。”",
+    "characters": [
+      "许知遥"
+    ],
+    "location": "公共服务大厅，审核窗口，墙面电子屏",
+    "lighting": "室内公共照明，冷白顶光，电子屏反光",
+    "must_not": [
+      "不要加入章节未出现的成人/显性内容",
+      "不要把角色身份画错",
+      "不要生成乱码文字或截图界面"
+    ],
+    "scene_id": "story_keyframe",
+    "image_goal": "剧情关键帧",
+    "visual_moment": "手机或屏幕出现关键消息，角色意识到事件背后有人操盘",
+    "pose_action": "close view of phone in hand, character face partially visible in reflection or background",
+    "emotion": "震动、寒意、线索突然落地",
+    "composition": "近景关键道具，手机屏幕和角色眼神形成视觉焦点",
+    "camera": "close-up, shallow depth of field, dramatic but readable framing"
+  }
+]

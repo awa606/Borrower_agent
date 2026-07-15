@@ -1,0 +1,43 @@
+{
+  "schema_version": "visual_role_index_v0",
+  "generated_at": "2026-07-15T14:35:59",
+  "count": 6,
+  "roles": [
+    {
+      "role_name": "许知遥",
+      "profile_path": "novel_workbench\\09_插画提示词流程\\series\\借名者\\visual_role_profiles\\许知遥.visual_role_profile.json",
+      "source_file": "novel_workbench\\01_角色库\\P1-N-5_借名者_人物圣经.md",
+      "source_kind": "character_bible_entry"
+    },
+    {
+      "role_name": "许栀",
+      "profile_path": "novel_workbench\\09_插画提示词流程\\series\\借名者\\visual_role_profiles\\许栀.visual_role_profile.json",
+      "source_file": "novel_workbench\\01_角色库\\P1-N-5_借名者_人物圣经.md",
+      "source_kind": "character_bible_entry"
+    },
+    {
+      "role_name": "谢闻舟",
+      "profile_path": "novel_workbench\\09_插画提示词流程\\series\\借名者\\visual_role_profiles\\谢闻舟.visual_role_profile.json",
+      "source_file": "novel_workbench\\01_角色库\\P1-N-5_借名者_人物圣经.md",
+      "source_kind": "character_bible_entry"
+    },
+    {
+      "role_name": "程鹿",
+      "profile_path": "novel_workbench\\09_插画提示词流程\\series\\借名者\\visual_role_profiles\\程鹿.visual_role_profile.json",
+      "source_file": "novel_workbench\\01_角色库\\P1-N-5_借名者_人物圣经.md",
+      "source_kind": "character_bible_entry"
+    },
+    {
+      "role_name": "罗岚",
+      "profile_path": "novel_workbench\\09_插画提示词流程\\series\\借名者\\visual_role_profiles\\罗岚.visual_role_profile.json",
+      "source_file": "novel_workbench\\01_角色库\\P1-N-5_借名者_人物圣经.md",
+      "source_kind": "character_bible_entry"
+    },
+    {
+      "role_name": "周应白",
+      "profile_path": "novel_workbench\\09_插画提示词流程\\series\\借名者\\visual_role_profiles\\周应白.visual_role_profile.json",
+      "source_file": "novel_workbench\\01_角色库\\P1-N-5_借名者_人物圣经.md",
+      "source_kind": "character_bible_entry"
+    }
+  ]
+}

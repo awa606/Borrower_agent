@@ -1,0 +1,16 @@
+{
+  "schema_version": "manga_style_card_v0",
+  "style_id": "default_manga_style_v0",
+  "source_policy": "text-only style card; reference comics are summarized manually, not used as training data",
+  "linework": "clean manga linework, readable silhouettes, controlled facial detail",
+  "color": "soft but clear color blocks, restrained saturation, cinematic contrast",
+  "composition": "single readable focal point, foreground subject separated from background",
+  "camera_language": "medium close-up, over-shoulder, establishing shot, and keyframe close-up are preferred for v0",
+  "rendering": "illustration, not photo-realistic, no copied panel layout",
+  "guardrails": [
+    "do not copy exact manga panels",
+    "do not use reference images as training data",
+    "style affects linework, color, composition, and camera only",
+    "style must not overwrite character identity"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": "illustration_prompt_run_v0",
+  "series_id": "借名者",
+  "generated_at": "2026-07-15T14:35:59",
+  "output_dir": "novel_workbench\\09_插画提示词流程\\series\\借名者",
+  "chapter_title": "她在屏幕里道歉",
+  "chapter_source": "novel_workbench\\05_章节正文\\V01_卷一\\V01_C001_借名者_她在屏幕里道歉_rev_opening_v3_rev1.md",
+  "character_bible": "novel_workbench\\01_角色库\\P1-N-5_借名者_人物圣经.md",
+  "include_legacy_role_cards": false,
+  "role_profile_count": 6,
+  "style_card": "novel_workbench\\09_插画提示词流程\\series\\借名者\\style_cards\\default_manga_style_v0.json",
+  "scene_specs": [
+    {
+      "chapter_title": "她在屏幕里道歉",
+      "source_summary": "许知遥排到监护审核窗口前，电子屏忽然切成一条热搜视频。 视频里的女人也叫许知遥。 她穿着一件灰色衬衫，坐在白墙前，低着眼说：“我是许知遥。我承认三年前的那份证明由我提供，我愿意承担所有后果。”",
+      "characters": [
+        "许知遥"
+      ],
+      "location": "公共服务大厅，审核窗口，墙面电子屏",
+      "lighting": "室内公共照明，冷白顶光，电子屏反光",
+      "must_not": [
+        "不要加入章节未出现的成人/显性内容",
+        "不要把角色身份画错",
+        "不要生成乱码文字或截图界面"
+      ],
+      "scene_id": "half_body_character",
+      "image_goal": "半身角色插画",
+      "visual_moment": "许知遥在压力下保持克制，手中保留关键材料或手机",
+      "pose_action": "upper body, tense shoulders, one hand holding documents or phone, controlled expression",
+      "emotion": "克制、紧张、强行保持理性",
+      "composition": "单人半身，人物占画面主体，背景信息简化但可辨",
+      "camera": "medium close-up, eye-level camera, slight foreground document detail"
+    },
+    {
+      "chapter_title": "她在屏幕里道歉",
+      "source_summary": "许知遥排到监护审核窗口前，电子屏忽然切成一条热搜视频。 视频里的女人也叫许知遥。 她穿着一件灰色衬衫，坐在白墙前，低着眼说：“我是许知遥。我承认三年前的那份证明由我提供，我愿意承担所有后果。”",
+      "characters": [
+        "许知遥"
+      ],
+      "location": "公共服务大厅，审核窗口，墙面电子屏",
+      "lighting": "室内公共照明，冷白顶光，电子屏反光",
+      "must_not": [
+        "不要加入章节未出现的成人/显性内容",
+        "不要把角色身份画错",
+        "不要生成乱码文字或截图界面"
+      ],
+      "scene_id": "scene_illustration",
+      "image_goal": "场景插画",
+      "visual_moment": "公共服务大厅，审核窗口，墙面电子屏中，公开视频或系统提示打断原本流程",
+      "pose_action": "main character standing near the service counter, surrounding people turning toward the screen",
+      "emotion": "公共压力、凝固的空气、被围观感",
+      "composition": "宽幅场景，角色、窗口、电子屏形成三角构图",
+      "camera": "wide shot, slightly elevated angle, clear environment storytelling"
+    },
+    {
+      "chapter_title": "她在屏幕里道歉",
+      "source_summary": "许知遥排到监护审核窗口前，电子屏忽然切成一条热搜视频。 视频里的女人也叫许知遥。 她穿着一件灰色衬衫，坐在白墙前，低着眼说：“我是许知遥。我承认三年前的那份证明由我提供，我愿意承担所有后果。”",
+      "characters": [
+        "许知遥"
+      ],
+      "location": "公共服务大厅，审核窗口，墙面电子屏",
+      "lighting": "室内公共照明，冷白顶光，电子屏反光",
+      "must_not": [
+        "不要加入章节未出现的成人/显性内容",
+        "不要把角色身份画错",
+        "不要生成乱码文字或截图界面"
+      ],
+      "scene_id": "story_keyframe",
+      "image_goal": "剧情关键帧",
+      "visual_moment": "手机或屏幕出现关键消息，角色意识到事件背后有人操盘",
+      "pose_action": "close view of phone in hand, character face partially visible in reflection or background",
+      "emotion": "震动、寒意、线索突然落地",
+      "composition": "近景关键道具，手机屏幕和角色眼神形成视觉焦点",
+      "camera": "close-up, shallow depth of field, dramatic but readable framing"
+    }
+  ],
+  "prompt_groups": [
+    {
+      "scene_id": "half_body_character",
+      "image_goal": "半身角色插画",
+      "prompt_blocks": {
+        "identity_block": "adult fictional character named 许知遥, same character identity, 许知遥，视觉外貌锚点待补充，先使用克制、清晰的现代角色设计",
+        "wardrobe_block": "服装未锁定，按当前场景选择朴素、清晰、不过度抢戏的造型",
+        "pose_action_block": "upper body, tense shoulders, one hand holding documents or phone, controlled expression, 克制、紧张、强行保持理性, 克制理性，先行动后情绪；紧张但控制住表情，动作利落",
+        "scene_block": "公共服务大厅，审核窗口，墙面电子屏, 室内公共照明，冷白顶光，电子屏反光, 许知遥在压力下保持克制，手中保留关键材料或手机",
+        "camera_block": "medium close-up, eye-level camera, slight foreground document detail, 单人半身，人物占画面主体，背景信息简化但可辨",
+        "style_block": "clean manga linework, readable silhouettes, controlled facial detail, soft but clear color blocks, restrained saturation, cinematic contrast, single readable focal point, foreground subject separated from background, medium close-up, over-shoulder, establishing shot, and keyframe close-up are preferred for v0, illustration, not photo-realistic, no copied panel layout",
+        "negative_block": "low quality, blurry, bad anatomy, extra fingers, broken hands, deformed face, different character, wrong identity, watermark, screenshot UI, garbled text, 不要改变角色身份, 不要把角色画成陌生人, 不要生成截图 UI、水印、乱码文字, 不要加入未在场景规格中出现的成人/显性元素, 不要加入章节未出现的成人/显性内容, 不要把角色身份画错, 不要生成乱码文字或截图界面",
+        "comfyui_params": {
+          "workflow_target": "text2img_single_illustration_v0",
+          "seed": 123456,
+          "steps": 28,
+          "cfg": 6.5,
+          "sampler": "dpmpp_2m_sde",
+          "scheduler": "karras",
+          "width": 1024,
+          "height": 1536,
+          "notes": "Prompt text only. No LoRA, no batch generation, no model file access in v0."
+        }
+      },
+      "positive_prompt": "adult fictional character named 许知遥, same character identity, 许知遥，视觉外貌锚点待补充，先使用克制、清晰的现代角色设计, 服装未锁定，按当前场景选择朴素、清晰、不过度抢戏的造型, upper body, tense shoulders, one hand holding documents or phone, controlled expression, 克制、紧张、强行保持理性, 克制理性，先行动后情绪；紧张但控制住表情，动作利落, 公共服务大厅，审核窗口，墙面电子屏, 室内公共照明，冷白顶光，电子屏反光, 许知遥在压力下保持克制，手中保留关键材料或手机, medium close-up, eye-level camera, slight foreground document detail, 单人半身，人物占画面主体，背景信息简化但可辨, clean manga linework, readable silhouettes, controlled facial detail, soft but clear color blocks, restrained saturation, cinematic contrast, single readable focal point, foreground subject separated from background, medium close-up, over-shoulder, establishing shot, and keyframe close-up are preferred for v0, illustration, not photo-realistic, no copied panel layout, high quality single illustration",
+      "negative_prompt": "low quality, blurry, bad anatomy, extra fingers, broken hands, deformed face, different character, wrong identity, watermark, screenshot UI, garbled text, 不要改变角色身份, 不要把角色画成陌生人, 不要生成截图 UI、水印、乱码文字, 不要加入未在场景规格中出现的成人/显性元素, 不要加入章节未出现的成人/显性内容, 不要把角色身份画错, 不要生成乱码文字或截图界面"
+    },
+    {
+      "scene_id": "scene_illustration",
+      "image_goal": "场景插画",
+      "prompt_blocks": {
+        "identity_block": "adult fictional character named 许知遥, same character identity, 许知遥，视觉外貌锚点待补充，先使用克制、清晰的现代角色设计",
+        "wardrobe_block": "服装未锁定，按当前场景选择朴素、清晰、不过度抢戏的造型",
+        "pose_action_block": "main character standing near the service counter, surrounding people turning toward the screen, 公共压力、凝固的空气、被围观感, 克制理性，先行动后情绪；紧张但控制住表情，动作利落",
+        "scene_block": "公共服务大厅，审核窗口，墙面电子屏, 室内公共照明，冷白顶光，电子屏反光, 公共服务大厅，审核窗口，墙面电子屏中，公开视频或系统提示打断原本流程",
+        "camera_block": "wide shot, slightly elevated angle, clear environment storytelling, 宽幅场景，角色、窗口、电子屏形成三角构图",
+        "style_block": "clean manga linework, readable silhouettes, controlled facial detail, soft but clear color blocks, restrained saturation, cinematic contrast, single readable focal point, foreground subject separated from background, medium close-up, over-shoulder, establishing shot, and keyframe close-up are preferred for v0, illustration, not photo-realistic, no copied panel layout",
+        "negative_block": "low quality, blurry, bad anatomy, extra fingers, broken hands, deformed face, different character, wrong identity, watermark, screenshot UI, garbled text, 不要改变角色身份, 不要把角色画成陌生人, 不要生成截图 UI、水印、乱码文字, 不要加入未在场景规格中出现的成人/显性元素, 不要加入章节未出现的成人/显性内容, 不要把角色身份画错, 不要生成乱码文字或截图界面",
+        "comfyui_params": {
+          "workflow_target": "text2img_single_illustration_v0",
+          "seed": 123457,
+          "steps": 28,
+          "cfg": 6.5,
+          "sampler": "dpmpp_2m_sde",
+          "scheduler": "karras",
+          "width": 1024,
+          "height": 1024,
+          "notes": "Prompt text only. No LoRA, no batch generation, no model file access in v0."
+        }
+      },
+      "positive_prompt": "adult fictional character named 许知遥, same character identity, 许知遥，视觉外貌锚点待补充，先使用克制、清晰的现代角色设计, 服装未锁定，按当前场景选择朴素、清晰、不过度抢戏的造型, main character standing near the service counter, surrounding people turning toward the screen, 公共压力、凝固的空气、被围观感, 克制理性，先行动后情绪；紧张但控制住表情，动作利落, 公共服务大厅，审核窗口，墙面电子屏, 室内公共照明，冷白顶光，电子屏反光, 公共服务大厅，审核窗口，墙面电子屏中，公开视频或系统提示打断原本流程, wide shot, slightly elevated angle, clear environment storytelling, 宽幅场景，角色、窗口、电子屏形成三角构图, clean manga linework, readable silhouettes, controlled facial detail, soft but clear color blocks, restrained saturation, cinematic contrast, single readable focal point, foreground subject separated from background, medium close-up, over-shoulder, establishing shot, and keyframe close-up are preferred for v0, illustration, not photo-realistic, no copied panel layout, high quality single illustration",
+      "negative_prompt": "low quality, blurry, bad anatomy, extra fingers, broken hands, deformed face, different character, wrong identity, watermark, screenshot UI, garbled text, 不要改变角色身份, 不要把角色画成陌生人, 不要生成截图 UI、水印、乱码文字, 不要加入未在场景规格中出现的成人/显性元素, 不要加入章节未出现的成人/显性内容, 不要把角色身份画错, 不要生成乱码文字或截图界面"
+    },
+    {
+      "scene_id": "story_keyframe",
+      "image_goal": "剧情关键帧",
+      "prompt_blocks": {
+        "identity_block": "adult fictional character named 许知遥, same character identity, 许知遥，视觉外貌锚点待补充，先使用克制、清晰的现代角色设计",
+        "wardrobe_block": "服装未锁定，按当前场景选择朴素、清晰、不过度抢戏的造型",
+        "pose_action_block": "close view of phone in hand, character face partially visible in reflection or background, 震动、寒意、线索突然落地, 克制理性，先行动后情绪；紧张但控制住表情，动作利落",
+        "scene_block": "公共服务大厅，审核窗口，墙面电子屏, 室内公共照明，冷白顶光，电子屏反光, 手机或屏幕出现关键消息，角色意识到事件背后有人操盘",
+        "camera_block": "close-up, shallow depth of field, dramatic but readable framing, 近景关键道具，手机屏幕和角色眼神形成视觉焦点",
+        "style_block": "clean manga linework, readable silhouettes, controlled facial detail, soft but clear color blocks, restrained saturation, cinematic contrast, single readable focal point, foreground subject separated from background, medium close-up, over-shoulder, establishing shot, and keyframe close-up are preferred for v0, illustration, not photo-realistic, no copied panel layout",
+        "negative_block": "low quality, blurry, bad anatomy, extra fingers, broken hands, deformed face, different character, wrong identity, watermark, screenshot UI, garbled text, 不要改变角色身份, 不要把角色画成陌生人, 不要生成截图 UI、水印、乱码文字, 不要加入未在场景规格中出现的成人/显性元素, 不要加入章节未出现的成人/显性内容, 不要把角色身份画错, 不要生成乱码文字或截图界面",
+        "comfyui_params": {
+          "workflow_target": "text2img_single_illustration_v0",
+          "seed": 123458,
+          "steps": 28,
+          "cfg": 6.5,
+          "sampler": "dpmpp_2m_sde",
+          "scheduler": "karras",
+          "width": 1024,
+          "height": 1024,
+          "notes": "Prompt text only. No LoRA, no batch generation, no model file access in v0."
+        }
+      },
+      "positive_prompt": "adult fictional character named 许知遥, same character identity, 许知遥，视觉外貌锚点待补充，先使用克制、清晰的现代角色设计, 服装未锁定，按当前场景选择朴素、清晰、不过度抢戏的造型, close view of phone in hand, character face partially visible in reflection or background, 震动、寒意、线索突然落地, 克制理性，先行动后情绪；紧张但控制住表情，动作利落, 公共服务大厅，审核窗口，墙面电子屏, 室内公共照明，冷白顶光，电子屏反光, 手机或屏幕出现关键消息，角色意识到事件背后有人操盘, close-up, shallow depth of field, dramatic but readable framing, 近景关键道具，手机屏幕和角色眼神形成视觉焦点, clean manga linework, readable silhouettes, controlled facial detail, soft but clear color blocks, restrained saturation, cinematic contrast, single readable focal point, foreground subject separated from background, medium close-up, over-shoulder, establishing shot, and keyframe close-up are preferred for v0, illustration, not photo-realistic, no copied panel layout, high quality single illustration",
+      "negative_prompt": "low quality, blurry, bad anatomy, extra fingers, broken hands, deformed face, different character, wrong identity, watermark, screenshot UI, garbled text, 不要改变角色身份, 不要把角色画成陌生人, 不要生成截图 UI、水印、乱码文字, 不要加入未在场景规格中出现的成人/显性元素, 不要加入章节未出现的成人/显性内容, 不要把角色身份画错, 不要生成乱码文字或截图界面"
+    }
+  ],
+  "stability_check": {
+    "repeat": 3,
+    "hashes": [
+      "240dd5c94743351c",
+      "240dd5c94743351c",
+      "240dd5c94743351c"
+    ],
+    "status": "passed"
+  },
+  "boundary": {
+    "text_only": true,
+    "no_lora_training": true,
+    "no_media_read": true,
+    "no_batch_generation": true
+  }
+}

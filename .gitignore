@@ -1,0 +1,74 @@
+# Local/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.tmp
+*.temp
+*.log
+
+# Python/runtime cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+
+# Local AIGC source material and generated media
+train_material/
+douyin_download/
+Bili/
+raw_images/
+raw_videos/
+generated/
+outputs/
+ComfyUI/output/
+webui/outputs/
+characters/**/metadata/*.csv
+
+# Media and archives
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+*.wmv
+*.mp3
+*.wav
+*.flac
+*.zip
+*.rar
+*.7z
+
+# Model/checkpoint artifacts
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+*.onnx
+models/
+models_hub/
+ComfyUI/models/
+webui/models/
+
+# Secrets and local env
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials/
