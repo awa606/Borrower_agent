@@ -37,6 +37,21 @@ M1.1 起，章节剧情插画按以下顺序组织 prompt：
 
 这意味着 prompt 不能由 `large office hall`、`blue lighting`、`people working` 这类环境词主导。环境只负责说明故事发生在哪里，画面焦点必须先落在许知遥、透明文件袋/手机、电子屏身份冒用事件上。
 
+## M1.2 narrative_priority
+
+M1.2 使用更严格的资产候选优先级：
+
+```text
+character > emotion > prop > environment
+```
+
+执行规则：
+
+- `character`：许知遥必须是半身或三分之二身，45 度侧脸或三分之二正面，脸部可见。
+- `emotion`：克制震惊，眼睛轻微睁大，嘴角收紧，不能是背影或空表情。
+- `prop`：透明文件袋和手机必须在胸前或手边清晰可辨。
+- `environment`：只保留一个巨大公共电子屏和公共审核大厅，不允许屏幕墙或监控中心。
+
 负面提示词单独组合：
 
 ```text
@@ -60,6 +75,13 @@ negative_identity_block
 - 中景必须有透明文件袋、蓝色便签或手机。
 - 背景必须有巨大公共电子屏，显示模糊女性影像或身份界面，但不生成可读长文本。
 - 情绪关键词使用“克制震惊”，不使用夸张尖叫或崩溃哭喊。
+
+## M1.2 资产候选图规则
+
+- 禁止 `back view only`、`monitor wall`、`cyber control room`、`hundreds of monitors`。
+- 背景屏幕数量固定为一个：`one giant public digital display behind her`。
+- 手机界面只能使用红色警示图标、模糊头像、抽象失败符号，不依赖可读文字。
+- 若生成结果没有脸部、没有文件袋/手机，或背景变成监控室，直接标记 `reference-only`。
 
 ## 输出
 

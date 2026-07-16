@@ -4,7 +4,7 @@
 
 ## 当前定位
 
-本仓库的 v0.1 目标是先搭建可复用模板。M1 目标是跑通第一条“小说到插画”生产链路。M1.1 继续强化首图问题：从“环境成立”推进到“人物叙事成立”，让许知遥、关键道具和身份冒用冲突成为画面第一优先级。
+本仓库的 v0.1 目标是先搭建可复用模板。M1 目标是跑通第一条“小说到插画”生产链路。M1.2 聚焦第一张资产级候选图：让许知遥的脸、手、透明文件袋/手机和单一巨大电子屏同时成立。
 
 当前主流程：
 
@@ -46,5 +46,7 @@
 - 提示词样例：`prompts/borrower/chapter001_hall/prompt.md`
 - M1.1 角色剧情图：`scenes/borrower/chapter001_identity_exposure/`
 - M1.1 提示词与评审：`prompts/borrower/chapter001_identity_exposure/`
+- M1.2 资产候选图：`scenes/borrower/chapter001_identity_exposure_v2/`
+- M1.2 最佳候选记录：`prompts/borrower/chapter001_identity_exposure_v2/`
 
-M1 只生成一张本地首图用于验证链路。图片文件继续被 `.gitignore` 排除，不上传 GitHub。
+本地生成图只用于验证和评审，图片文件继续被 `.gitignore` 排除，不上传 GitHub。
