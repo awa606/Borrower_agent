@@ -3,6 +3,7 @@
 Thumbs.db
 .idea/
 .vscode/
+local_refs/
 *.tmp
 *.temp
 *.log

@@ -62,3 +62,16 @@ prompts/borrower/chapter001_hall/review.md
 - 下一步修复建议。
 
 不得伪造 `001.png` 或生成成功记录。
+
+## M1.3 controlled composition 运行规则
+
+- M1.3 可以临时启动本地 ComfyUI，但运行结束后必须停止本轮启动的进程并确认 `http://127.0.0.1:8188` 不再响应。
+- 参考图只放在 ignored 本地路径 `local_refs/` 和 ComfyUI 运行输入目录，不提交 GitHub。
+- workflow 中的 `LoadImage` 只能使用运行期文件名，例如 `m1_3_chatgpt_composition.png`，不能写入 `C:\Users\...` 或 `D:\sd.webui\...` 绝对路径。
+- `controlnet_composition` 只允许使用一个结构控制模块。若 `/object_info` 中 `ControlNetLoader.control_net_name` 为空，必须记录阻断，不得伪造 ControlNet 结果。
+- `img2img_composition` 使用低到中等重绘强度，当前记录值为 `denoise=0.45`。
+- 本地生成图建议归档到 ignored 路径：
+
+```text
+borrower/illustration/chapter001_identity_exposure_m1_3/
+```

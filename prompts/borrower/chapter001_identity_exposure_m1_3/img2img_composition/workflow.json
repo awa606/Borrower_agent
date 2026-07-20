@@ -1,0 +1,88 @@
+{
+  "4": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "animagine-xl-4.0-opt.safetensors"
+    }
+  },
+  "10": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "m1_3_chatgpt_composition.png"
+    }
+  },
+  "11": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": ["10", 0],
+      "upscale_method": "lanczos",
+      "width": 768,
+      "height": 1024,
+      "crop": "center"
+    }
+  },
+  "12": {
+    "class_type": "VAEEncode",
+    "inputs": {
+      "pixels": ["11", 0],
+      "vae": ["4", 2]
+    }
+  },
+  "6": {
+    "class_type": "CLIPTextEncodeSDXL",
+    "inputs": {
+      "clip": ["4", 1],
+      "width": 768,
+      "height": 1024,
+      "crop_w": 0,
+      "crop_h": 0,
+      "target_width": 768,
+      "target_height": 1024,
+      "text_g": "Xu Zhiyao, 27-year-old modern Chinese woman, realistic suspense protagonist, visible face, three-quarter front view or 45-degree side face, upper body to three-quarter body, character dominates the right foreground, quiet restrained shock, slightly widened eyes, lips pressed tight, controlled panic, not crying, not screaming, holding a transparent plastic identity document folder against her chest, blurred certificate pages and one blurred ID photo page visible inside the folder, optional secondary smartphone only if it does not distract, icon-only identity failure interface, one single giant public video screen in the left background, blurred female video frame on the screen, abstract identity mismatch icon, small red warning symbol, no readable text, public service hall, guardianship review counters in depth, cold white institutional lights, clean reflective floor, a few blurred background people, 35mm cinematic medium narrative shot, face then hands then transparent folder then background screen visual order, deep navy black and cool gray-blue palette, cyan electronic glow, small red identity abnormal accent, restrained modern suspense manga illustration, clean linework, controlled facial detail, high quality single illustration",
+      "text_l": "Xu Zhiyao, 27-year-old modern Chinese woman, realistic suspense protagonist, visible face, three-quarter front view or 45-degree side face, upper body to three-quarter body, character dominates the right foreground, quiet restrained shock, slightly widened eyes, lips pressed tight, controlled panic, not crying, not screaming, holding a transparent plastic identity document folder against her chest, blurred certificate pages and one blurred ID photo page visible inside the folder, optional secondary smartphone only if it does not distract, icon-only identity failure interface, one single giant public video screen in the left background, blurred female video frame on the screen, abstract identity mismatch icon, small red warning symbol, no readable text, public service hall, guardianship review counters in depth, cold white institutional lights, clean reflective floor, a few blurred background people, 35mm cinematic medium narrative shot, face then hands then transparent folder then background screen visual order, deep navy black and cool gray-blue palette, cyan electronic glow, small red identity abnormal accent, restrained modern suspense manga illustration, clean linework, controlled facial detail, high quality single illustration"
+    }
+  },
+  "7": {
+    "class_type": "CLIPTextEncodeSDXL",
+    "inputs": {
+      "clip": ["4", 1],
+      "width": 768,
+      "height": 1024,
+      "crop_w": 0,
+      "crop_h": 0,
+      "target_width": 768,
+      "target_height": 1024,
+      "text_g": "low quality, blurry, bad anatomy, broken hands, extra fingers, deformed face, different character, faceless silhouette, back view only, tiny distant character, monitor wall, many screens, hundreds of monitors, cyber control room, server room, portrait studio, flat blue background, front-facing ID portrait, readable text, fake text, Chinese characters, English letters, numbers, subtitles, watermark, QR code, smartphone as main subject, warning-icon earrings, red exclamation earrings, school uniform, teenage girl, 22 years old, idol costume, fantasy armor, glamorous dress, oversexualized pose, screaming, crying loudly, old-series character traits",
+      "text_l": "low quality, blurry, bad anatomy, broken hands, extra fingers, deformed face, different character, faceless silhouette, back view only, tiny distant character, monitor wall, many screens, hundreds of monitors, cyber control room, server room, portrait studio, flat blue background, front-facing ID portrait, readable text, fake text, Chinese characters, English letters, numbers, subtitles, watermark, QR code, smartphone as main subject, warning-icon earrings, red exclamation earrings, school uniform, teenage girl, 22 years old, idol costume, fantasy armor, glamorous dress, oversexualized pose, screaming, crying loudly, old-series character traits"
+    }
+  },
+  "3": {
+    "class_type": "KSampler",
+    "inputs": {
+      "seed": 2026072031,
+      "steps": 28,
+      "cfg": 6.5,
+      "sampler_name": "dpmpp_2m_sde",
+      "scheduler": "karras",
+      "denoise": 0.45,
+      "model": ["4", 0],
+      "positive": ["6", 0],
+      "negative": ["7", 0],
+      "latent_image": ["12", 0]
+    }
+  },
+  "8": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": ["3", 0],
+      "vae": ["4", 2]
+    }
+  },
+  "9": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "filename_prefix": "borrower_m1_3/img2img_composition_2026072031",
+      "images": ["8", 0]
+    }
+  }
+}

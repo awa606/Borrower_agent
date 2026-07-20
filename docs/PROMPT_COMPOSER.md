@@ -83,6 +83,39 @@ negative_identity_block
 - 手机界面只能使用红色警示图标、模糊头像、抽象失败符号，不依赖可读文字。
 - 若生成结果没有脸部、没有文件袋/手机，或背景变成监控室，直接标记 `reference-only`。
 
+## M1.3 controlled composition 规则
+
+M1.3 不再要求纯 Prompt 同时解决构图、道具、剧情和角色一致性。参考图只用于 composition/layout，不作为许知遥标准脸，也不作为风格参考。
+
+M1.3 的 prompt 顺序固定为：
+
+```text
+character
+> emotion
+> transparent identity folder
+> single public video screen
+> public service hall
+> camera
+> style
+```
+
+执行规则：
+
+- `character`：许知遥必须是三分之二正面或 45 度侧脸，脸部可见。
+- `emotion`：克制震惊，不能大哭、尖叫、偶像化微笑或空表情。
+- `transparent identity folder`：透明文件袋是主道具，内部必须有模糊证件页和模糊证件照片页。
+- `single public video screen`：背景只允许一个巨大公共电子屏，表现女性视频画面和身份异常图标。
+- `public service hall`：大厅只作为纵深和制度空间，不允许屏幕墙、监控中心或服务器机房主导画面。
+- `camera`：中景叙事镜头，视觉顺序为脸、手、文件袋、电子屏。
+- `style`：沿用《借名者》冷色公共机构悬疑插画基调，但参考图不作为强制风格输入。
+
+删除或弱化：
+
+- 手机不再是主图失败条件，仅作为 optional secondary prop。
+- 不依赖可读中文或英文，最终文字由后期排版添加。
+- 不使用 `portrait studio`、`flat blue background`、`front-facing ID portrait`。
+- 不用大量重复 negative prompt 代替明确的画面规格。
+
 ## 输出
 
 - `prompt.md`：人类可读 Prompt Blocks。

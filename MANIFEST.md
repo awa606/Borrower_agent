@@ -71,9 +71,17 @@
 - 本地生成 3 个 seed 小样，只提交最佳候选的 prompt、workflow 和 review。
 - 资产候选标准为总分至少 42/60，且角色一致性、剧情表达、构图均不低于 7/10。
 
+## M1.3 Notes
+
+- M1.3 目标是验证可控构图，不宣称正式角色资产。
+- 用户参考图只用于 composition/layout；`identity_reference=false`，`style_reference=false`。
+- 本地参考图位于 ignored 路径 `local_refs/m1_3_chatgpt_composition.png`，不提交 GitHub。
+- 三组实验为 `text2img_baseline`、`controlnet_composition`、`img2img_composition`，每组使用相同 Prompt 和 seed 列表。
+- `controlnet_composition` 因当前 ComfyUI `ControlNetLoader.control_net_name` 为空被阻断，已记录失败原因，不伪造结果。
+- 本次只允许状态 `rejected`、`reference-only`、`composition-approved`，不得使用 `asset-approved`。
+
 ## Next
 
-1. 若 M1.2 分数达标，把最佳候选标记为许知遥视觉资产参考。
-2. 若 M1.2 仍未达标，继续只修构图与表情，不扩展多图。
-3. M1.3/M1.2 后续再进入三镜头连续性验证。
-4. 补齐其他五名《借名者》角色的同结构角色素材库。
+1. M1.4 需要进入角色身份锁定测试，补充许知遥脸部参考、固定发型/服装锚点和可接受表情范围。
+2. 若需要继续 ControlNet 构图测试，先把可用 ControlNet 模型放入 ComfyUI 可识别的 controlnet 路径，再重新查询 `/object_info`。
+3. 在角色身份未锁定前，不进入 LoRA、RAG、多 Agent 或批量漫画生成。

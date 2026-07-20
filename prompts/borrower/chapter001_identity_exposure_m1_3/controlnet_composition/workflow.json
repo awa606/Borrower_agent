@@ -1,0 +1,27 @@
+{
+  "status": "blocked",
+  "blocked_stage": "ComfyUI /object_info",
+  "blocked_reason": "ControlNetLoader.input.required.control_net_name returned an empty list, so no Canny, Lineart, or Depth ControlNet model was available.",
+  "workflow_submitted": false,
+  "reference_image": "m1_3_chatgpt_composition.png",
+  "reference_usage": "composition_only",
+  "intended_control": {
+    "module": "single ControlNet structure control",
+    "preferred_preprocessor": "Canny",
+    "fallbacks": ["Lineart", "Depth"],
+    "strength": 0.65,
+    "start_percent": 0.0,
+    "end_percent": 0.75
+  },
+  "intended_params": {
+    "checkpoint": "animagine-xl-4.0-opt.safetensors",
+    "seeds": [2026072031, 2026072032],
+    "width": 768,
+    "height": 1024,
+    "batch_size": 1,
+    "steps": 28,
+    "cfg": 6.5,
+    "sampler": "dpmpp_2m_sde",
+    "scheduler": "karras"
+  }
+}

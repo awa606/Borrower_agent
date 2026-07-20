@@ -4,7 +4,7 @@
 
 ## 当前定位
 
-本仓库的 v0.1 目标是先搭建可复用模板。M1 目标是跑通第一条“小说到插画”生产链路。M1.2 聚焦第一张资产级候选图：让许知遥的脸、手、透明文件袋/手机和单一巨大电子屏同时成立。
+本仓库的 v0.1 目标是先搭建可复用模板。M1 目标是跑通第一条“小说到插画”生产链路。M1.3 聚焦可控构图验证：不再只依赖纯文本 Prompt，而是比较 text2img、ControlNet 构图控制和 img2img 构图参考三种方式。
 
 当前主流程：
 
@@ -48,5 +48,7 @@
 - M1.1 提示词与评审：`prompts/borrower/chapter001_identity_exposure/`
 - M1.2 资产候选图：`scenes/borrower/chapter001_identity_exposure_v2/`
 - M1.2 最佳候选记录：`prompts/borrower/chapter001_identity_exposure_v2/`
+- M1.3 可控构图验证：`scenes/borrower/chapter001_identity_exposure_m1_3/`
+- M1.3 三组实验记录：`prompts/borrower/chapter001_identity_exposure_m1_3/`
 
 本地生成图只用于验证和评审，图片文件继续被 `.gitignore` 排除，不上传 GitHub。
