@@ -1,34 +1,52 @@
 # Borrower Agent
 
-《借名者》小说与插画/漫画前期流程仓库。
+《借名者》小说与插画/漫画前期流程仓库，用于记录作品文本、创作知识库、本地脚本、插画提示词流程，以及后续可复制的 AI 创作流水线模板。
 
-本仓库用于记录和规划：
+## 当前定位
 
-- 小说设定、人物圣经、大纲、细纲、章节正文、伏笔与状态表。
-- 插画提示词流程，包括视觉角色库、风格卡和 ComfyUI Prompt Blocks。
-- 本地小说 agent 脚本、system prompts、Open WebUI 知识库构建资料。
-- P1-N 阶段工作报告和本地总编输出记录。
+本仓库的 v0.1 目标是先搭建可复用模板。M1 目标是跑通第一条“小说到插画”生产链路。M1.2 聚焦第一张资产级候选图：让许知遥的脸、手、透明文件袋/手机和单一巨大电子屏同时成立。
+
+当前主流程：
+
+```text
+小说片段 -> 场景规格 -> 角色素材库 -> Prompt Blocks -> ComfyUI 单图参数
+```
 
 ## 目录
 
-- `novel/`：当前《借名者》小说文本与结构资料。
-- `illustration_comic/`：插画/漫画提示词流程，当前只包含《借名者》系列隔离库。
+- `novel/`：当前《借名者》小说文本、人物圣经、大纲、细纲、章节正文、伏笔与状态文档。
+- `characters/`：v0.1 新增的文本/视觉角色素材库，当前先建立《借名者》许知遥 MVP。
+- `scenes/`：小说场景转画面规格样例。
+- `prompts/`：按角色、场景和画面目标整理的 Prompt Blocks、首图 prompt、实际工作流和评审记录。
+- `templates/`：可复制到其他项目的角色卡、场景卡、章节分析、提示词、风格参考和评审模板。
+- `illustration_comic/`：已有插画/漫画提示词流程，当前保留 v0 输出和 smoke test 记录。
 - `agent_tools/`：小说 agent 脚本、system prompts 和小说知识库文本。
-- `reports/`：阶段报告和本地总编输出。
-- `docs/`：项目控制文档、导出清单和安全边界。
+- `reports/`：P1-N 阶段报告与本地总编输出记录。
+- `docs/`：项目架构、流程、安全边界、版本规则和质量检查文档。
 
 ## 边界
 
-本仓库不保存图片、视频、训练素材、模型权重、ComfyUI 输出或 Open WebUI 凭据。
+本仓库只保存文本、脚本、JSON、Markdown 和配置说明。不保存图片、视频、训练素材、模型权重、ComfyUI 输出或本地服务凭据。
 
-旧系列角色不会默认进入《借名者》视觉角色库；只允许作为可迁移的流程经验被文档化。
+旧系列角色不会进入《借名者》角色素材库；只能作为流程经验被文档化。
 
-## 当前阶段
+## 使用方式
 
-第一阶段目标是跑通：
+1. 先阅读 `docs/AI_CREATION_PIPELINE.md` 理解小说到插画提示词的流程。
+2. 用 `templates/chapter_visual_analysis.md` 把章节转成视觉需求。
+3. 用 `characters/borrower/xuzhiyao/` 匹配角色视觉锚点。
+4. 用 `scenes/borrower/chapter001_hall/` 建立场景卡、环境、光线和镜头。
+5. 用 `docs/PROMPT_COMPOSER.md` 组合 Prompt Blocks。
+6. 按 `docs/COMFYUI_PIPELINE.md` 运行单图 ComfyUI 测试，并在 `review.md` 记录结果。
 
-```text
-小说内容 -> 画面规格 -> 角色库匹配 -> ComfyUI Prompt Blocks -> 单张插画提示词
-```
+## 当前 MVP
 
-暂不进入完整漫画分镜生产，不训练 LoRA，不批量处理素材。
+- 角色：`characters/borrower/xuzhiyao/`
+- 场景：`scenes/borrower/chapter001_hall/`
+- 提示词样例：`prompts/borrower/chapter001_hall/prompt.md`
+- M1.1 角色剧情图：`scenes/borrower/chapter001_identity_exposure/`
+- M1.1 提示词与评审：`prompts/borrower/chapter001_identity_exposure/`
+- M1.2 资产候选图：`scenes/borrower/chapter001_identity_exposure_v2/`
+- M1.2 最佳候选记录：`prompts/borrower/chapter001_identity_exposure_v2/`
+
+本地生成图只用于验证和评审，图片文件继续被 `.gitignore` 排除，不上传 GitHub。
